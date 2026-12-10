@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="225" viewBox="0 0 420 225" role="img" aria-label="Kruti587 Top Languages">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="24" y="62" width="372" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="224" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <text x="24" y="36" fill="#A78BFA" font-size="18" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Most Used Languages</text>
+  <g clip-path="url(#bar-clip)">
+    <rect x="24" y="62" width="372" height="10" fill="#21262D"/>
+    <rect x="24.00" y="62" width="160.84" height="10" fill="#3178c6"/><rect x="184.84" y="62" width="103.43" height="10" fill="#f34b7d"/><rect x="288.26" y="62" width="39.79" height="10" fill="#3572A5"/><rect x="328.05" y="62" width="25.97" height="10" fill="#f1e05a"/><rect x="354.02" y="62" width="19.35" height="10" fill="#e34c26"/><rect x="373.36" y="62" width="7.69" height="10" fill="#663399"/>
+  </g>
+  <circle cx="29" cy="100" r="5" fill="#3178c6"/><text x="40" y="104" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">TypeScript <tspan fill="#8B949E">43.2%</tspan></text><circle cx="221" cy="100" r="5" fill="#f34b7d"/><text x="232" y="104" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">C++ <tspan fill="#8B949E">27.8%</tspan></text><circle cx="29" cy="132" r="5" fill="#3572A5"/><text x="40" y="136" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">Python <tspan fill="#8B949E">10.7%</tspan></text><circle cx="221" cy="132" r="5" fill="#f1e05a"/><text x="232" y="136" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">JavaScript <tspan fill="#8B949E">7.0%</tspan></text><circle cx="29" cy="164" r="5" fill="#e34c26"/><text x="40" y="168" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">HTML <tspan fill="#8B949E">5.2%</tspan></text><circle cx="221" cy="164" r="5" fill="#663399"/><text x="232" y="168" fill="#FFFFFF" font-size="12.5" font-family="Segoe UI, Ubuntu, sans-serif">CSS <tspan fill="#8B949E">2.1%</tspan></text>
+</svg>

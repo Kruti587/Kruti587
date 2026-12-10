@@ -60,10 +60,12 @@ I build research-driven software at the intersection of mathematics, applied AI,
 <!-- PROJECTS:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [WeatherIntel](https://github.com/Kruti587/WeatherIntel) | Environmental monitoring platform with adaptive alert thresholds from seasonal baselines and rolling averages | TypeScript, React, Express, PostgreSQL |
-| [resume_checker](https://github.com/Kruti587/resume_checker) | Tooling to review and score resumes | JavaScript |
-| [skin-twin](https://github.com/Kruti587/skin-twin) | Applied product work in TypeScript | TypeScript |
-| [GenAI](https://github.com/Kruti587/GenAI) | Coursework from the Samsung Innovation program | Generative AI |
+| [CivicPulse](https://github.com/Kruti587/CivicPulse) | No description provided yet | HTML |
+| [FleetMind](https://github.com/Kruti587/FleetMind) | No description provided yet | JavaScript |
+| [HoneyPot](https://github.com/Kruti587/HoneyPot) | No description provided yet | Java |
+| [Pixora](https://github.com/Kruti587/Pixora) | No description provided yet | JavaScript |
+| [git-lab](https://github.com/Kruti587/git-lab) | GIT version control experiment | — |
+| [picture-puzzle](https://github.com/Kruti587/picture-puzzle) | Picture Slide Puzzle Game built with Python and Tkinter | Python |
 <!-- PROJECTS:END -->
 
 <h2 align="center">Tech stack</h2>
