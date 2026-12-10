@@ -60,10 +60,10 @@ I build research-driven software at the intersection of mathematics, applied AI,
 <!-- PROJECTS:START -->
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [CivicPulse](https://github.com/Kruti587/CivicPulse) | No description provided yet | HTML |
-| [FleetMind](https://github.com/Kruti587/FleetMind) | No description provided yet | JavaScript |
-| [HoneyPot](https://github.com/Kruti587/HoneyPot) | No description provided yet | Java |
-| [Pixora](https://github.com/Kruti587/Pixora) | No description provided yet | JavaScript |
+| [CivicPulse](https://github.com/Kruti587/CivicPulse) | A pure PySpark (pyspark.sql + pyspark.ml) end-to-end citizen grievance triage, information extraction, SOP retrieval, and Q&A pipeline designed to deploy directly on any Apache… | HTML |
+| [FleetMind](https://github.com/Kruti587/FleetMind) | pip install -r requirements.txt python app.py # open http://127.0.0.1:8000 API keys are printed on first start and saved in .keys. The admin key can add, upload and label; the… | JavaScript |
+| [HoneyPot](https://github.com/Kruti587/HoneyPot) | A multiport honeypot whose fake Linux shell is powered by a local LLM (llama3.2:3b via Ollama), paired with a pure-Java Random Forest classifier that labels each attacker session… | Java |
+| [Pixora](https://github.com/Kruti587/Pixora) | An event-driven, serverless image pixelation platform on AWS (ap-southeast-2, Sydney), built with AWS SAM, Python 3.12, Pillow, SQS, DynamoDB, CloudWatch, SNS, and a modular… | JavaScript |
 | [git-lab](https://github.com/Kruti587/git-lab) | GIT version control experiment | — |
 | [picture-puzzle](https://github.com/Kruti587/picture-puzzle) | Picture Slide Puzzle Game built with Python and Tkinter | Python |
 <!-- PROJECTS:END -->
