@@ -1,472 +1,472 @@
-<svg xmlns="http://www.w3.org/2000/svg"
- width="900" height="1180"
- style="background:black">
-  <text x="10" y="15"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                                                 .                                             </text>
-  <text x="10" y="30"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                                           .....+==:-::..--. ...                               </text>
-  <text x="10" y="45"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                                       ...:*++==--+-==-=:-::...:..                             </text>
-  <text x="10" y="60"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                                   . :**+=--==-::::::-===.:+ .    :.                           </text>
-  <text x="10" y="75"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                                ..*++--==-:..         -.:--:. .     :..                        </text>
-  <text x="10" y="90"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                              .:*==++. .. . .          +==.::  .      ...                      </text>
-  <text x="10" y="105"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                           .-#*=--.: :.::--        .: .:----: .:         ..                    </text>
-  <text x="10" y="120"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                         .=#*==::   --- -:= . ..   . . .:.:.: ..       .  .:.                  </text>
-  <text x="10" y="135"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                       .:#+:+-.  -=. :-. .         .   :. -:- -:     . .... :..                </text>
-  <text x="10" y="150"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                      :+==-:::-:+: -:.-               .:. :::  .    ...     ....               </text>
-  <text x="10" y="165"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                   .-++=:+-.==-.==:::. ::              .:.  . :::    . ..     .:.              </text>
-  <text x="10" y="180"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                  :++=-=-.=:=-: -.- .. ..               .:.  ....:     .        :..            </text>
-  <text x="10" y="195"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                 :*+=:+-=*=:=:*:-: :..    :.         .::..-::   ...    .      . . ..           </text>
-  <text x="10" y="210"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">                -*+=-*=.+*=+:*-:.. . ..  ..           ::..:::: .. ..:         .    ..          </text>
-  <text x="10" y="225"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">               :====*= ==.-:*-   :. .::               :..::.:.:--::.               ..          </text>
-  <text x="10" y="240"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">              :+-=-*= =..*+=:..=:.:. ::           :...--=:-=-=-:--- .       .        .         </text>
-  <text x="10" y="255"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">             -+#---: -..*=+=..::+-. :       ....-::---:--=-=-=---:---::          .   :.        </text>
-  <text x="10" y="270"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">            =+*+-+-.-.:+*=-..:+=--.      .:--=-=--=--=--======+-+:--::-::             :.       </text>
-  <text x="10" y="285"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">           -**+=*-+.:-++--.:.-=-=..    .-==----=====--+*=====-====---:::::           . :       </text>
-  <text x="10" y="300"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">          .==*-=*:..::==--:.-=--.     .-==++=+======+-+*+=====-----::-:::-:           . .      </text>
-  <text x="10" y="315"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">          --+*-*=.:.:*=+:=- =::       -====++=+*=++=*--++++++===+==--::-:::-:           .      </text>
-  <text x="10" y="330"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">         .+-*-**+:.-++=.=:-.-+.      .--=+++==+*-====+--------::--::--------=-           .     </text>
-  <text x="10" y="345"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">         -=+-*=+- :*+=:=+ ...:      ::-=+++++*+*+====+++*-+++++++=+----------=-          .     </text>
-  <text x="10" y="360"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">         --+.++=* =+*--=:: ---     .=-+**+*#++*++*+=*=++*-+=========-==---=-==+:               </text>
-  <text x="10" y="375"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :=+:-==# :+#+:=-  :-::     .=++*****+++**+*++*=*+-=-====+++*++=--.-++-==.         .    </text>
-  <text x="10" y="390"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :-*.=-=* -##-=-.+:--=-    .. .==++*#+=+*+++*:=-=----=+==::.    ..-:..=*=:          .   </text>
-  <text x="10" y="405"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       ..::-#.*= =%*#=:.: *.+- :. .--:.     -==+++*=#==-=---:      .-++==-=--:.:=.         .   </text>
-  <text x="10" y="420"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       .=:--::+ #+=++::..:---- .. .-:---:.......:+++=+=--.      :--=::----=----:-:         .   </text>
-  <text x="10" y="435"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       .:==-++- ++++=..-. : :-     .:::::  :...:-=#+*-:..       ++**+:-=-: :---=-+.        .   </text>
-  <text x="10" y="450"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :+- :+ .#+++:=- -== .-  ..       .. .::::+*#*=:...    --.*:%..    .....-:--    .-:..   </text>
-  <text x="10" y="465"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :-= :- =**#- -- ==--.:  ..:.    .=-. .-=--#**=:..      *#%  .  -=    ..::-=    :::=.   </text>
-  <text x="10" y="480"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        -+-.+==##+--:=::.:.:..  .  .......  .-:--++*++-:: :  ::=++--::.::....---:--.  .   -.   </text>
-  <text x="10" y="495"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        -+..- +#+*:.:: .  ::    ::.......... =:-+=##**-:..:: .. ..  ..   ....------:-:==: :..  </text>
-  <text x="10" y="510"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :=..-.#*+.:.=...= ::             .:=========*+-::.. ...-==-:.---=++==--:---:.==+::.    </text>
-  <text x="10" y="525"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        =- .-=*-:..-.: .:::.   .--..::====+=-====*#+==-=.....-:::===+++++=++-----::= --+ -. .  </text>
-  <text x="10" y="540"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        +-:.=*+-=-. - :-:..:   =-:-=======++==-++#*#*+:-:..::  :===++++**++=*++---:-  .::+. .  </text>
-  <text x="10" y="555"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       :.+ .==+: ..=..=:::.   :+-+*+++*+*=-=**#*###***=--.::::. :==+**+**+*+*==-=::-  :: .  .  </text>
-  <text x="10" y="570"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       --- -===.::+ :=:.-:. ..*-=#***+=+-...:+++++***=--:..::::  -++**+*++====+==:::: :=-   :  </text>
-  <text x="10" y="585"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       :---*=-..... +::-. . .*-=#+*+=+=-..=+*****=:.-:.        ::.-=+++++=+==-:::::..:#.-. .:  </text>
-  <text x="10" y="600"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :--=:+.+:==:=:.:..:-+--=*+*==-...=*=+**++*+=..:-:...::-:... -=+++==-=:-.:::.:#*-=.  .. </text>
-  <text x="10" y="615"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">        :==.-:=+=-=...:- :=---+==++-.. -====+++++**+*+---:::::.-:.... -:--=:.::.:::-:* --   .  </text>
-  <text x="10" y="630"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">       .:-::-=-=+ ..-: :-=----=*++-:- =-=*#*#+==+**===: ...:::  :--:.  +---::.::---.=+-=.  .:  </text>
-  <text x="10" y="645"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">      .==-..++:=-.:-: %*.==+**-==+++-.-.    ... :-----.+==..  .       :#*--:::==--= #.::  :.:  </text>
-  <text x="10" y="660"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">      :+-=-.---.- :  .==.==+++#*#++=+.:==+********#*+=---.:::   ::---.=**-::-=+=---. .#*. .:.. </text>
-  <text x="10" y="675"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">     .=-= -:. :.         ==++******+*+:+=+++++*****+=-+-:--=:--=:::::.+=+-:==-==-+.   .* .. ...</text>
-  <text x="10" y="690"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">     :==-.  .:..   ::    .++*******+++++=+++*+****++----=::::::--:--::===-----=-=:       :.....</text>
-  <text x="10" y="705"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">     -:=-:: :.:.   .=.    -*+**##***++++++++++++*++*++:-.:--:-:--:-:-:-:::---=-:-       . .:...</text>
-  <text x="10" y="720"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">    .+*=..:  -.:           -#**##******++######*#++*=++===:----:--:---:=-::::::-.           :..</text>
-  <text x="10" y="735"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">    -==#=   :..:            :**************#***%###**+====+=-----::---=---:::-:.            :..</text>
-  <text x="10" y="750"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">   -=+-:-:  :. :       .     .+#**************###***++==-=-+----:------.::-.-.           . .:..</text>
-  <text x="10" y="765"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">  .:+-:-:+. -..      .-.       -*+*************##***+*+--===---::::--...--..:              :.:.</text>
-  <text x="10" y="780"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">   -++*:-+: : ..:  ..::-:      .--++**++++++******++=+--:--=-------...::. ...           ..:.:..</text>
-  <text x="10" y="795"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">   =+=+.=*: :   .  .:..::       ..:::-=++****+++++=====-----..          :-:-            . :..:.</text>
-  <text x="10" y="810"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">   ++=+-+*:: ..-.  .:: .:        .:::::...::-=====---: ...           ..:-::-      ....:.   :.:-</text>
-  <text x="10" y="825"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">  :=+*-:=+-: ..::.  :. -:         .--:--=:::-:...:        ..       :-:--::=-      .  ...   .:..</text>
-  <text x="10" y="840"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">  --*+=+++- - --..:.:=:  .   .      :--:---=+++++==-.          ::.:-.:::---::  .  .  . .    :..</text>
-  <text x="10" y="855"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve"> .+++*..==:+:.=:: - -=: . :.         .--==-==+++=+=-==-----.:::...:::::----:-  . ..  . :    .::</text>
-  <text x="10" y="870"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve"> -+++-+-*+--:. -- ...----++   .  .  :..-::=++++++++===-::::-.:.-.:::=---::---   .       .      </text>
-  <text x="10" y="885"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve"> ***=.-*+--..+- :--: ==-.-+ ..:- :: :..-:::-++=++++====-:::::::::===--------=:        . :      </text>
-  <text x="10" y="900"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve"> **+:+ *- :.++=:=-.-.:==.=+ . ==:-. :..::==-==++++++*+----:::::-=====---------        ::.     .</text>
-  <text x="10" y="915"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">:-+==-=:+.+::==-::...--=.-+ . -=--::--::====+++++++++*+++==-:-==-===--------=.        .        </text>
-  <text x="10" y="930"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">++==---.+ .:--.-::=+. *-=-=  .-==:-.-:::=--==++=+++++*+==--===--===+--=----=:          . ...   </text>
-  <text x="10" y="945"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">*+*=.--=:.- -:.  :-=: -=-=:   :---..---:=-++*=+++*++++*===::=---=--==----=-:           .. ... .</text>
-  <text x="10" y="960"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">*=+.=+ .:. -.    --=*-:::+:. . +=- :----===++*++++++=+*-+-===---=--=====--.::.              ::.</text>
-  <text x="10" y="975"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">**.-=- =::=.      +:+=-:*=. :. =-=  --::--==+*+++**+=*=+=---=----=-+=:::::.::             .:  :</text>
-  <text x="10" y="990"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">-+.*=-:-=:.      =.-+==-=.::   ....   :-=--===+****+*+=+----:-:--===::::::::-             :    </text>
-  <text x="10" y="1005"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">*:--::::=:        . :=:+::.: ..   :..   :-========+===-=-::---++=-::::::=:-=:              :   </text>
-  <text x="10" y="1020"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">=:== .--:        .::... . -. :.:  ::::..  .-=-=-======+===:---+=+=::-:=+-=+=  .             :. </text>
-  <text x="10" y="1035"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">-=-. = -.       . .:::: .:   :-. :-::::     .--=========--=-=+===+:::==-=-=*  .:            .:.</text>
-  <text x="10" y="1050"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">-:+ ===            ..   :  .: -:--::-.       ..-:::=++==----+*+*==:::+=====-    .:           .:</text>
-  <text x="10" y="1065"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">==:--::.         ...     .::- :::::-.   . .   .-::::::----++*++++-:-=-=-==#:     ..:           </text>
-  <text x="10" y="1080"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">+:::--                   :: :.-:-=:.       .::.-:::::-:--+*++++++--=-=--=+-        .:.         </text>
-  <text x="10" y="1095"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">=-=::.-                  .. .:--=.       . .:.:.-::---:-+=++=+++*+=-=----+.         .. . ..    </text>
-  <text x="10" y="1110"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">:::: -.    .   .  .         .-==. .         ..-.-:--:--===*++++==+-----=-:            :. . ..  </text>
-  <text x="10" y="1125"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">-:..= ...   .:: .  .       :.:-. .:       ..-.-..-=--:-++-+**++++**=+++===   . .     :.: ... ..</text>
-  <text x="10" y="1140"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">---...::    :- --. . .... .:-:.   .   .    :..::::-=:::=--=+=++++++*++=+*.   :.:     ::-:  ... </text>
-  <text x="10" y="1155"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">--.  :. .  .-:-::: . .     :..  . .        :..:-:-.-=:==++-=+*+**++++=+#:   .:.:    .::::    : </text>
-  <text x="10" y="1170"
-      fill="#A78BFA"
-      font-family="Courier New, monospace"
-      font-size="11"
-      letter-spacing="1"
-      xml:space="preserve">= ::  ...::....-:-...    .:.   .:..  .     :...:..-.----+=*==*+*+*++++-.    -..:    .-:::    : </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1180" viewBox="0 0 900 1180" style="background:#0D1117">
+<defs>
+  <clipPath id="clip0">
+    <rect x="0" y="3" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.00s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip1">
+    <rect x="0" y="18" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.04s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip2">
+    <rect x="0" y="33" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.08s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip3">
+    <rect x="0" y="48" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.12s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip4">
+    <rect x="0" y="63" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.16s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip5">
+    <rect x="0" y="78" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.20s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip6">
+    <rect x="0" y="93" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.24s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip7">
+    <rect x="0" y="108" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.28s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip8">
+    <rect x="0" y="123" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.32s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip9">
+    <rect x="0" y="138" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.36s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip10">
+    <rect x="0" y="153" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.40s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip11">
+    <rect x="0" y="168" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.44s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip12">
+    <rect x="0" y="183" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.48s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip13">
+    <rect x="0" y="198" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.52s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip14">
+    <rect x="0" y="213" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.56s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip15">
+    <rect x="0" y="228" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.60s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip16">
+    <rect x="0" y="243" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.64s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip17">
+    <rect x="0" y="258" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.68s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip18">
+    <rect x="0" y="273" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.72s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip19">
+    <rect x="0" y="288" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.76s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip20">
+    <rect x="0" y="303" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.80s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip21">
+    <rect x="0" y="318" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.84s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip22">
+    <rect x="0" y="333" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.88s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip23">
+    <rect x="0" y="348" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.92s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip24">
+    <rect x="0" y="363" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="0.96s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip25">
+    <rect x="0" y="378" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.00s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip26">
+    <rect x="0" y="393" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.04s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip27">
+    <rect x="0" y="408" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.08s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip28">
+    <rect x="0" y="423" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.12s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip29">
+    <rect x="0" y="438" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.16s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip30">
+    <rect x="0" y="453" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.20s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip31">
+    <rect x="0" y="468" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.24s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip32">
+    <rect x="0" y="483" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.28s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip33">
+    <rect x="0" y="498" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.32s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip34">
+    <rect x="0" y="513" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.36s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip35">
+    <rect x="0" y="528" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.40s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip36">
+    <rect x="0" y="543" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.44s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip37">
+    <rect x="0" y="558" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.48s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip38">
+    <rect x="0" y="573" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.52s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip39">
+    <rect x="0" y="588" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.56s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip40">
+    <rect x="0" y="603" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.60s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip41">
+    <rect x="0" y="618" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.64s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip42">
+    <rect x="0" y="633" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.68s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip43">
+    <rect x="0" y="648" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.72s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip44">
+    <rect x="0" y="663" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.76s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip45">
+    <rect x="0" y="678" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.80s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip46">
+    <rect x="0" y="693" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.84s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip47">
+    <rect x="0" y="708" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.88s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip48">
+    <rect x="0" y="723" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.92s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip49">
+    <rect x="0" y="738" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="1.96s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip50">
+    <rect x="0" y="753" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.00s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip51">
+    <rect x="0" y="768" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.04s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip52">
+    <rect x="0" y="783" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.08s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip53">
+    <rect x="0" y="798" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.12s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip54">
+    <rect x="0" y="813" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.16s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip55">
+    <rect x="0" y="828" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.20s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip56">
+    <rect x="0" y="843" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.24s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip57">
+    <rect x="0" y="858" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.28s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip58">
+    <rect x="0" y="873" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.32s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip59">
+    <rect x="0" y="888" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.36s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip60">
+    <rect x="0" y="903" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.40s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip61">
+    <rect x="0" y="918" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.44s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip62">
+    <rect x="0" y="933" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.48s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip63">
+    <rect x="0" y="948" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.52s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip64">
+    <rect x="0" y="963" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.56s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip65">
+    <rect x="0" y="978" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.60s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip66">
+    <rect x="0" y="993" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.64s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip67">
+    <rect x="0" y="1008" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.68s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip68">
+    <rect x="0" y="1023" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.72s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip69">
+    <rect x="0" y="1038" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.76s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip70">
+    <rect x="0" y="1053" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.80s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip71">
+    <rect x="0" y="1068" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.84s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip72">
+    <rect x="0" y="1083" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.88s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip73">
+    <rect x="0" y="1098" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.92s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip74">
+    <rect x="0" y="1113" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="2.96s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip75">
+    <rect x="0" y="1128" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="3.00s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip76">
+    <rect x="0" y="1143" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="3.04s" fill="freeze" />
+    </rect>
+  </clipPath>
+  <clipPath id="clip77">
+    <rect x="0" y="1158" width="0" height="15">
+      <animate attributeName="width" from="0" to="900" dur="0.28s" begin="3.08s" fill="freeze" />
+    </rect>
+  </clipPath>
+</defs>
+  <text x="10" y="15" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip0)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.00s" fill="freeze" />                                                 .                                             </text>
+  <text x="10" y="30" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip1)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.04s" fill="freeze" />                                           .....+==:-::..--. ...                               </text>
+  <text x="10" y="45" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip2)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.08s" fill="freeze" />                                       ...:*++==--+-==-=:-::...:..                             </text>
+  <text x="10" y="60" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip3)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.12s" fill="freeze" />                                   . :**+=--==-::::::-===.:+ .    :.                           </text>
+  <text x="10" y="75" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip4)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.16s" fill="freeze" />                                ..*++--==-:..         -.:--:. .     :..                        </text>
+  <text x="10" y="90" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip5)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.20s" fill="freeze" />                              .:*==++. .. . .          +==.::  .      ...                      </text>
+  <text x="10" y="105" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip6)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.24s" fill="freeze" />                           .-#*=--.: :.::--        .: .:----: .:         ..                    </text>
+  <text x="10" y="120" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip7)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.28s" fill="freeze" />                         .=#*==::   --- -:= . ..   . . .:.:.: ..       .  .:.                  </text>
+  <text x="10" y="135" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip8)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.32s" fill="freeze" />                       .:#+:+-.  -=. :-. .         .   :. -:- -:     . .... :..                </text>
+  <text x="10" y="150" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip9)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.36s" fill="freeze" />                      :+==-:::-:+: -:.-               .:. :::  .    ...     ....               </text>
+  <text x="10" y="165" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip10)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.40s" fill="freeze" />                   .-++=:+-.==-.==:::. ::              .:.  . :::    . ..     .:.              </text>
+  <text x="10" y="180" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip11)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.44s" fill="freeze" />                  :++=-=-.=:=-: -.- .. ..               .:.  ....:     .        :..            </text>
+  <text x="10" y="195" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip12)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.48s" fill="freeze" />                 :*+=:+-=*=:=:*:-: :..    :.         .::..-::   ...    .      . . ..           </text>
+  <text x="10" y="210" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip13)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.52s" fill="freeze" />                -*+=-*=.+*=+:*-:.. . ..  ..           ::..:::: .. ..:         .    ..          </text>
+  <text x="10" y="225" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip14)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.56s" fill="freeze" />               :====*= ==.-:*-   :. .::               :..::.:.:--::.               ..          </text>
+  <text x="10" y="240" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip15)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.60s" fill="freeze" />              :+-=-*= =..*+=:..=:.:. ::           :...--=:-=-=-:--- .       .        .         </text>
+  <text x="10" y="255" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip16)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.64s" fill="freeze" />             -+#---: -..*=+=..::+-. :       ....-::---:--=-=-=---:---::          .   :.        </text>
+  <text x="10" y="270" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip17)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.68s" fill="freeze" />            =+*+-+-.-.:+*=-..:+=--.      .:--=-=--=--=--======+-+:--::-::             :.       </text>
+  <text x="10" y="285" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip18)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.72s" fill="freeze" />           -**+=*-+.:-++--.:.-=-=..    .-==----=====--+*=====-====---:::::           . :       </text>
+  <text x="10" y="300" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip19)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.76s" fill="freeze" />          .==*-=*:..::==--:.-=--.     .-==++=+======+-+*+=====-----::-:::-:           . .      </text>
+  <text x="10" y="315" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip20)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.80s" fill="freeze" />          --+*-*=.:.:*=+:=- =::       -====++=+*=++=*--++++++===+==--::-:::-:           .      </text>
+  <text x="10" y="330" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip21)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.84s" fill="freeze" />         .+-*-**+:.-++=.=:-.-+.      .--=+++==+*-====+--------::--::--------=-           .     </text>
+  <text x="10" y="345" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip22)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.88s" fill="freeze" />         -=+-*=+- :*+=:=+ ...:      ::-=+++++*+*+====+++*-+++++++=+----------=-          .     </text>
+  <text x="10" y="360" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip23)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.92s" fill="freeze" />         --+.++=* =+*--=:: ---     .=-+**+*#++*++*+=*=++*-+=========-==---=-==+:               </text>
+  <text x="10" y="375" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip24)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.96s" fill="freeze" />        :=+:-==# :+#+:=-  :-::     .=++*****+++**+*++*=*+-=-====+++*++=--.-++-==.         .    </text>
+  <text x="10" y="390" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip25)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.00s" fill="freeze" />        :-*.=-=* -##-=-.+:--=-    .. .==++*#+=+*+++*:=-=----=+==::.    ..-:..=*=:          .   </text>
+  <text x="10" y="405" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip26)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.04s" fill="freeze" />       ..::-#.*= =%*#=:.: *.+- :. .--:.     -==+++*=#==-=---:      .-++==-=--:.:=.         .   </text>
+  <text x="10" y="420" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip27)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.08s" fill="freeze" />       .=:--::+ #+=++::..:---- .. .-:---:.......:+++=+=--.      :--=::----=----:-:         .   </text>
+  <text x="10" y="435" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip28)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.12s" fill="freeze" />       .:==-++- ++++=..-. : :-     .:::::  :...:-=#+*-:..       ++**+:-=-: :---=-+.        .   </text>
+  <text x="10" y="450" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip29)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.16s" fill="freeze" />        :+- :+ .#+++:=- -== .-  ..       .. .::::+*#*=:...    --.*:%..    .....-:--    .-:..   </text>
+  <text x="10" y="465" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip30)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.20s" fill="freeze" />        :-= :- =**#- -- ==--.:  ..:.    .=-. .-=--#**=:..      *#%  .  -=    ..::-=    :::=.   </text>
+  <text x="10" y="480" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip31)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.24s" fill="freeze" />        -+-.+==##+--:=::.:.:..  .  .......  .-:--++*++-:: :  ::=++--::.::....---:--.  .   -.   </text>
+  <text x="10" y="495" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip32)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.28s" fill="freeze" />        -+..- +#+*:.:: .  ::    ::.......... =:-+=##**-:..:: .. ..  ..   ....------:-:==: :..  </text>
+  <text x="10" y="510" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip33)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.32s" fill="freeze" />        :=..-.#*+.:.=...= ::             .:=========*+-::.. ...-==-:.---=++==--:---:.==+::.    </text>
+  <text x="10" y="525" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip34)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.36s" fill="freeze" />        =- .-=*-:..-.: .:::.   .--..::====+=-====*#+==-=.....-:::===+++++=++-----::= --+ -. .  </text>
+  <text x="10" y="540" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip35)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.40s" fill="freeze" />        +-:.=*+-=-. - :-:..:   =-:-=======++==-++#*#*+:-:..::  :===++++**++=*++---:-  .::+. .  </text>
+  <text x="10" y="555" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip36)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.44s" fill="freeze" />       :.+ .==+: ..=..=:::.   :+-+*+++*+*=-=**#*###***=--.::::. :==+**+**+*+*==-=::-  :: .  .  </text>
+  <text x="10" y="570" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip37)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.48s" fill="freeze" />       --- -===.::+ :=:.-:. ..*-=#***+=+-...:+++++***=--:..::::  -++**+*++====+==:::: :=-   :  </text>
+  <text x="10" y="585" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip38)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.52s" fill="freeze" />       :---*=-..... +::-. . .*-=#+*+=+=-..=+*****=:.-:.        ::.-=+++++=+==-:::::..:#.-. .:  </text>
+  <text x="10" y="600" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip39)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.56s" fill="freeze" />        :--=:+.+:==:=:.:..:-+--=*+*==-...=*=+**++*+=..:-:...::-:... -=+++==-=:-.:::.:#*-=.  .. </text>
+  <text x="10" y="615" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip40)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.60s" fill="freeze" />        :==.-:=+=-=...:- :=---+==++-.. -====+++++**+*+---:::::.-:.... -:--=:.::.:::-:* --   .  </text>
+  <text x="10" y="630" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip41)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.64s" fill="freeze" />       .:-::-=-=+ ..-: :-=----=*++-:- =-=*#*#+==+**===: ...:::  :--:.  +---::.::---.=+-=.  .:  </text>
+  <text x="10" y="645" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip42)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.68s" fill="freeze" />      .==-..++:=-.:-: %*.==+**-==+++-.-.    ... :-----.+==..  .       :#*--:::==--= #.::  :.:  </text>
+  <text x="10" y="660" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip43)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.72s" fill="freeze" />      :+-=-.---.- :  .==.==+++#*#++=+.:==+********#*+=---.:::   ::---.=**-::-=+=---. .#*. .:.. </text>
+  <text x="10" y="675" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip44)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.76s" fill="freeze" />     .=-= -:. :.         ==++******+*+:+=+++++*****+=-+-:--=:--=:::::.+=+-:==-==-+.   .* .. ...</text>
+  <text x="10" y="690" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip45)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.80s" fill="freeze" />     :==-.  .:..   ::    .++*******+++++=+++*+****++----=::::::--:--::===-----=-=:       :.....</text>
+  <text x="10" y="705" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip46)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.84s" fill="freeze" />     -:=-:: :.:.   .=.    -*+**##***++++++++++++*++*++:-.:--:-:--:-:-:-:::---=-:-       . .:...</text>
+  <text x="10" y="720" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip47)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.88s" fill="freeze" />    .+*=..:  -.:           -#**##******++######*#++*=++===:----:--:---:=-::::::-.           :..</text>
+  <text x="10" y="735" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip48)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.92s" fill="freeze" />    -==#=   :..:            :**************#***%###**+====+=-----::---=---:::-:.            :..</text>
+  <text x="10" y="750" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip49)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.96s" fill="freeze" />   -=+-:-:  :. :       .     .+#**************###***++==-=-+----:------.::-.-.           . .:..</text>
+  <text x="10" y="765" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip50)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.00s" fill="freeze" />  .:+-:-:+. -..      .-.       -*+*************##***+*+--===---::::--...--..:              :.:.</text>
+  <text x="10" y="780" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip51)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.04s" fill="freeze" />   -++*:-+: : ..:  ..::-:      .--++**++++++******++=+--:--=-------...::. ...           ..:.:..</text>
+  <text x="10" y="795" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip52)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.08s" fill="freeze" />   =+=+.=*: :   .  .:..::       ..:::-=++****+++++=====-----..          :-:-            . :..:.</text>
+  <text x="10" y="810" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip53)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.12s" fill="freeze" />   ++=+-+*:: ..-.  .:: .:        .:::::...::-=====---: ...           ..:-::-      ....:.   :.:-</text>
+  <text x="10" y="825" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip54)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.16s" fill="freeze" />  :=+*-:=+-: ..::.  :. -:         .--:--=:::-:...:        ..       :-:--::=-      .  ...   .:..</text>
+  <text x="10" y="840" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip55)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.20s" fill="freeze" />  --*+=+++- - --..:.:=:  .   .      :--:---=+++++==-.          ::.:-.:::---::  .  .  . .    :..</text>
+  <text x="10" y="855" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip56)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.24s" fill="freeze" /> .+++*..==:+:.=:: - -=: . :.         .--==-==+++=+=-==-----.:::...:::::----:-  . ..  . :    .::</text>
+  <text x="10" y="870" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip57)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.28s" fill="freeze" /> -+++-+-*+--:. -- ...----++   .  .  :..-::=++++++++===-::::-.:.-.:::=---::---   .       .      </text>
+  <text x="10" y="885" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip58)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.32s" fill="freeze" /> ***=.-*+--..+- :--: ==-.-+ ..:- :: :..-:::-++=++++====-:::::::::===--------=:        . :      </text>
+  <text x="10" y="900" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip59)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.36s" fill="freeze" /> **+:+ *- :.++=:=-.-.:==.=+ . ==:-. :..::==-==++++++*+----:::::-=====---------        ::.     .</text>
+  <text x="10" y="915" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip60)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.40s" fill="freeze" />:-+==-=:+.+::==-::...--=.-+ . -=--::--::====+++++++++*+++==-:-==-===--------=.        .        </text>
+  <text x="10" y="930" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip61)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.44s" fill="freeze" />++==---.+ .:--.-::=+. *-=-=  .-==:-.-:::=--==++=+++++*+==--===--===+--=----=:          . ...   </text>
+  <text x="10" y="945" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip62)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.48s" fill="freeze" />*+*=.--=:.- -:.  :-=: -=-=:   :---..---:=-++*=+++*++++*===::=---=--==----=-:           .. ... .</text>
+  <text x="10" y="960" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip63)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.52s" fill="freeze" />*=+.=+ .:. -.    --=*-:::+:. . +=- :----===++*++++++=+*-+-===---=--=====--.::.              ::.</text>
+  <text x="10" y="975" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip64)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.56s" fill="freeze" />**.-=- =::=.      +:+=-:*=. :. =-=  --::--==+*+++**+=*=+=---=----=-+=:::::.::             .:  :</text>
+  <text x="10" y="990" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip65)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.60s" fill="freeze" />-+.*=-:-=:.      =.-+==-=.::   ....   :-=--===+****+*+=+----:-:--===::::::::-             :    </text>
+  <text x="10" y="1005" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip66)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.64s" fill="freeze" />*:--::::=:        . :=:+::.: ..   :..   :-========+===-=-::---++=-::::::=:-=:              :   </text>
+  <text x="10" y="1020" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip67)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.68s" fill="freeze" />=:== .--:        .::... . -. :.:  ::::..  .-=-=-======+===:---+=+=::-:=+-=+=  .             :. </text>
+  <text x="10" y="1035" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip68)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.72s" fill="freeze" />-=-. = -.       . .:::: .:   :-. :-::::     .--=========--=-=+===+:::==-=-=*  .:            .:.</text>
+  <text x="10" y="1050" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip69)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.76s" fill="freeze" />-:+ ===            ..   :  .: -:--::-.       ..-:::=++==----+*+*==:::+=====-    .:           .:</text>
+  <text x="10" y="1065" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip70)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.80s" fill="freeze" />==:--::.         ...     .::- :::::-.   . .   .-::::::----++*++++-:-=-=-==#:     ..:           </text>
+  <text x="10" y="1080" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip71)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.84s" fill="freeze" />+:::--                   :: :.-:-=:.       .::.-:::::-:--+*++++++--=-=--=+-        .:.         </text>
+  <text x="10" y="1095" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip72)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.88s" fill="freeze" />=-=::.-                  .. .:--=.       . .:.:.-::---:-+=++=+++*+=-=----+.         .. . ..    </text>
+  <text x="10" y="1110" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip73)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.92s" fill="freeze" />:::: -.    .   .  .         .-==. .         ..-.-:--:--===*++++==+-----=-:            :. . ..  </text>
+  <text x="10" y="1125" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip74)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.96s" fill="freeze" />-:..= ...   .:: .  .       :.:-. .:       ..-.-..-=--:-++-+**++++**=+++===   . .     :.: ... ..</text>
+  <text x="10" y="1140" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip75)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="3.00s" fill="freeze" />---...::    :- --. . .... .:-:.   .   .    :..::::-=:::=--=+=++++++*++=+*.   :.:     ::-:  ... </text>
+  <text x="10" y="1155" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip76)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="3.04s" fill="freeze" />--.  :. .  .-:-::: . .     :..  . .        :..:-:-.-=:==++-=+*+**++++=+#:   .:.:    .::::    : </text>
+  <text x="10" y="1170" fill="#A78BFA" font-family="Courier New, monospace" font-size="11" letter-spacing="1" xml:space="preserve" opacity="0" clip-path="url(#clip77)"><animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="3.08s" fill="freeze" />= ::  ...::....-:-...    .:.   .:..  .     :...:..-.----+=*==*+*+*++++-.    -..:    .-:::    : </text>
 </svg>

@@ -2,71 +2,49 @@ import html
 
 
 def generate_svg(input_file, output_file):
-    with open(input_file, "r") as f:
+    with open(input_file, "r", encoding="utf-8") as f:
         lines = [line.rstrip("\n") for line in f.readlines()]
 
     font_size = 11
     line_height = 15
     width = 900
-    height = line_height * len(lines)
+    height = line_height * len(lines) + 10
 
-    svg_elements = []
+    defs_elements = []
+    text_elements = []
 
     for i, line in enumerate(lines):
         escaped = html.escape(line)
         y = (i + 1) * line_height
 
-        duration = 0.6 + len(line) * 0.01  # typing speed
-        delay = i * 0.08
+        duration = 0.28
+        delay = i * 0.04
 
-        svg_elements.append(
-            f"""
-<defs>
-  <clipPath id="clip{i}">
-    <rect x="0" y="{y - line_height + 3}" width="0" height="{line_height}">
-      <animate attributeName="width"
-               from="0" to="{width}"
-               dur="{duration}s"
-               begin="{delay}s"
-               fill="freeze" />
-    </rect>
-  </clipPath>
-</defs>
-
-<text x="10" y="{y}"
-      fill="#00ff88"
-      font-family="Courier New, monospace"
-      font-size="{font_size}"
-      letter-spacing="1"
-      xml:space="preserve"
-      clip-path="url(#clip{i})">
-  {escaped}
-</text>
-
-<!-- Cursor -->
-<rect x="10" y="{y - line_height + 4}"
-      width="8" height="{line_height - 4}"
-      fill="#00ff88">
-  <animate attributeName="x"
-           from="10" to="{width}"
-           dur="{duration}s"
-           begin="{delay}s"
-           fill="freeze" />
-  <animate attributeName="opacity"
-           values="1;0;1"
-           dur="0.6s"
-           repeatCount="indefinite" />
-</rect>
-"""
+        defs_elements.append(
+            f'  <clipPath id="clip{i}">\n'
+            f'    <rect x="0" y="{y - line_height + 3}" width="0" height="{line_height}">\n'
+            f'      <animate attributeName="width" from="0" to="{width}" dur="{duration}s" begin="{delay:.2f}s" fill="freeze" />\n'
+            f'    </rect>\n'
+            f'  </clipPath>\n'
         )
 
-    svg_content = f"""<svg xmlns="http://www.w3.org/2000/svg"
- width="{width}" height="{height}"
- style="background:black">
-{''.join(svg_elements)}
-</svg>"""
+        text_elements.append(
+            f'  <text x="10" y="{y}" fill="#A78BFA" font-family="Courier New, monospace" '
+            f'font-size="{font_size}" letter-spacing="1" xml:space="preserve" '
+            f'opacity="0" clip-path="url(#clip{i})">'
+            f'<animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="{delay:.2f}s" fill="freeze" />'
+            f'{escaped}</text>\n'
+        )
 
-    with open(output_file, "w") as f:
+    svg_content = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" style="background:#0D1117">\n'
+        f'<defs>\n{"".join(defs_elements)}</defs>\n'
+        f'{"".join(text_elements)}'
+        f'</svg>\n'
+    )
+
+    with open(output_file, "w", encoding="utf-8") as f:
         f.write(svg_content)
 
     print(f"SVG saved to {output_file}")
